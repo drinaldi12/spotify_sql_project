@@ -341,38 +341,31 @@ To improve query performance, For this, we will optimize the following query:
     - The query retrieved tracks based on the `artist` column, and the performance metrics were as follows:
         - Planning time (P.T.): **10.3 ms**
     - Below is the **screenshot** of the `EXPLAIN ANALYZE` result before optimization:
-      ![EXPLAIN ANALYZE Before Index](
+      ![EXPLAIN ANALYZE Before Index](https://github.com/drinaldi12/spotify_sql_project/blob/main/Pre-Index%20Spotify.png)
 
 - **Index Creation on the `artist` Column**
     - To optimize the query performance, we created an index on the `artist` column. This ensures faster retrieval of rows where the artist is queried.
     - **SQL command** for creating the index:
       ```sql
-      CREATE INDEX idx_artist ON spotify_tracks(artist);
+      CREATE INDEX idx_artist ON spotify (artist);
       ```
 
 - **Performance Analysis After Index Creation**
     - After creating the index, we ran the same query again and observed significant improvements in performance:
         - Planning time (P.T.): **0.0713 ms**
     - Below is the **screenshot** of the `EXPLAIN` result after index creation:
-      ![EXPLAIN After Index](https://github.com/najirh/najirh-Spotify-Data-Analysis-using-SQL/blob/main/spotify_explain_after_index.png)
-
-- **Graphical Performance Comparison**
-    - A graph illustrating the comparison between the initial query execution time and the optimized query execution time after index creation.
-    - **Graph view** shows the significant drop in both execution and planning times:
-      ![Performance Graph](https://github.com/najirh/najirh-Spotify-Data-Analysis-using-SQL/blob/main/spotify_graphical%20view%203.png)
-      ![Performance Graph](https://github.com/najirh/najirh-Spotify-Data-Analysis-using-SQL/blob/main/spotify_graphical%20view%202.png)
-      ![Performance Graph](https://github.com/najirh/najirh-Spotify-Data-Analysis-using-SQL/blob/main/spotify_graphical%20view%201.png)
+      ![EXPLAIN After Index](https://github.com/drinaldi12/spotify_sql_project/blob/main/Post-Index%20Spotify.png)
 
 This optimization shows how indexing can drastically reduce query time, improving the overall performance of our database operations in the Spotify project.
 ---
 
 ## Technology Stack
-- **Database**: PostgreSQL
+- **Database**: MySQL 
 - **SQL Queries**: DDL, DML, Aggregations, Joins, Subqueries, Window Functions
-- **Tools**: pgAdmin 4 (or any SQL editor), PostgreSQL (via Homebrew, Docker, or direct installation)
-
+- **Tools**: MySQL Workbench 8.0 (or any SQL editor)
+- 
 ## How to Run the Project
-1. Install PostgreSQL and pgAdmin (if not already installed).
+1. Install MySQL Workbench 8.0 (if not already installed).
 2. Set up the database schema and tables using the provided normalization structure.
 3. Insert the sample data into the respective tables.
 4. Execute SQL queries to solve the listed problems.
@@ -381,7 +374,7 @@ This optimization shows how indexing can drastically reduce query time, improvin
 ---
 
 ## Next Steps
-- **Visualize the Data**: Use a data visualization tool like **Tableau** or **Power BI** to create dashboards based on the query results.
+- **Visualize the Data**: Use a data visualization tool like **Power BI** or **Tableau** to create dashboards based on the query results.
 - **Expand Dataset**: Add more rows to the dataset for broader analysis and scalability testing.
 - **Advanced Querying**: Dive deeper into query optimization and explore the performance of SQL queries on larger datasets.
 
@@ -394,3 +387,14 @@ If you would like to contribute to this project, feel free to fork the repositor
 
 ## License
 This project is licensed under the MIT License.
+
+## Author - Dominic Rinaldi
+
+This project is part of my portfolio, showcasing the SQL skills essential for data analyst roles. If you have any questions, feedback, or would like to collaborate, feel free to get in touch!
+
+### My Socials
+
+- **LinkedIn**: [Connect with me professionally](https://www.linkedin.com/in/dominicrinaldi)
+- **My Portfolio**: [View my Portfolio](https://dominicrinaldi.carrd.co/#)
+
+Thank you for your support, and I look forward to connecting with you!
