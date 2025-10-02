@@ -363,7 +363,7 @@ This optimization shows how indexing can drastically reduce query time, improvin
 - **Database**: MySQL 
 - **SQL Queries**: DDL, DML, Aggregations, Joins, Subqueries, Window Functions
 - **Tools**: MySQL Workbench 8.0 (or any SQL editor)
-- 
+
 ## How to Run the Project
 1. Install MySQL Workbench 8.0 (if not already installed).
 2. Set up the database schema and tables using the provided normalization structure.
