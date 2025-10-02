@@ -356,7 +356,7 @@ To improve query performance, For this, we will optimize the following query:
     - Below is the **screenshot** of the `EXPLAIN` result after index creation:
       ![EXPLAIN After Index](https://github.com/drinaldi12/spotify_sql_project/blob/main/Post-Index%20Spotify.png)
 
-This optimization shows how indexing can drastically reduce query time, improving the overall performance of our database operations in the Spotify project.
+#### This optimization shows how indexing can drastically reduce query time, improving the overall performance of our database operations in the Spotify project.
 ---
 
 ## Technology Stack
